@@ -1,3 +1,15 @@
+<p align="center">
+  <img src="docs/images/banner.jpg" alt="Tripo × Charakuru クリスマスチャレンジ" width="100%">
+</p>
+
+<p align="center">
+  <img src="docs/images/sample.gif" alt="見本の動画" width="240">
+</p>
+
+<p align="center">
+  <img src="layout_guide.png" alt="レイアウト図" width="100%">
+</p>
+
 # クリスマス オリキャラ リレー：制作キット
 
 イベントの概要、参加のしかた、提出、利用条件はイベントページにあります。このフォルダは、作るための素材です。
