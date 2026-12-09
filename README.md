@@ -1,9 +1,5 @@
 <p align="center">
-  <img src="docs/images/banner.jpg" alt="Tripo × Charakuru クリスマスチャレンジ" width="100%">
-</p>
-
-<p align="center">
-  <img src="docs/images/sample.gif" alt="見本の動画" width="240">
+  <img src="docs/images/banner.jpg" alt="Tripo × Charakuru クリスマスチャレンジ" width="75%"><img src="docs/images/sample.gif" alt="見本の動画" width="23.7%">
 </p>
 
 <p align="center">
